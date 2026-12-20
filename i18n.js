@@ -239,6 +239,8 @@ function gmArea(a){ const t = GM_I18N_AREAS[a]; return GM_LANG === 'ja' || !t ? 
 
 /* ---------------- コラムのタグ ---------------- */
 const GM_I18N_TAGS = {
+  'チキンカツ':['Chicken Katsu','치킨가스'],
+  '井土ヶ谷':['Idogaya','이도가야'],
   'カムジャタン':['Gamjatang','감자탕'],
   '関内':['Kannai','간나이'],
   '天神':['Tenjin','덴진'],
@@ -415,7 +417,7 @@ const GM_I18N_RANK = {
   107:{en:['Nekomaru Shokudo','Kikuna'],ko:['네코마루 식당','기쿠나']},
   108:{en:['Hitsuji no Osama','Okanocho / Lunch available'],ko:['히쓰지노 오사마','오카노초 / 점심 있음']},
   109:{en:['YAKITORI Gokuu','Shimbashi / Rikyu'],ko:['YAKITORI 고쿠','신바시 리큐']},
-  110:{en:['Tonkatsu Sakurai','Idogaya'],ko:['돈가스 사쿠라이','이도가야']},
+  110:{en:['Tonkatsu Sakurai','Idogaya / Old shop rooted in a butcher / Chicken katsu set / Champion-don'],ko:['돈가스 사쿠라이','이도가야 / 정육점에 뿌리를 둔 노포 / 치킨가스 정식 / 챔피언동']},
   111:{en:['Shonan Aji Fry Arata','Fujisawa Station'],ko:['쇼난 아지후라이 아라타','후지사와역']},
   112:{en:['Katsuretsuan','Bashamichi'],ko:['가쓰레쓰안','바샤미치']},
   113:{en:['Steak Oyadama','Isezakicho'],ko:['스테이크 오야다마','이세자키초']},
